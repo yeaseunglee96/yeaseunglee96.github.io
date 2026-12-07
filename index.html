@@ -89,6 +89,9 @@
 .kpis span{display:block;font-size:13px;font-weight:700;margin-top:4px}
 .kpis small{display:block;font-size:12px;color:var(--muted);line-height:1.6;margin-top:2px}
 .project-detail.more{margin-top:22px}
+.project-detail.more.screens{margin-top:14px}
+.project-detail.more.screens .detail-body>figure:first-child{margin-top:4px}
+.project-detail.more.screens .media-grid.bbiyong-shots{margin:4px 0 0}
 .project-detail.more .service-intro{margin-top:4px}
 .award.metric{background:var(--ink);color:var(--mint)}
 .award.prize{background:#FFF1D6;color:#7A4A00}
@@ -265,14 +268,6 @@
           <li><b>:candidate → 헬스체크 → :latest (내가 변경)</b><span>실패하면 검증된 :latest로 복귀</span></li>
         </ol>
       </section>
-      <figure class="phone-row" aria-label="가볼래 1.0.6 앱 화면">
-        <img src="img/gabolle-v106-home.jpg" alt="가볼래 홈 화면" loading="lazy">
-        <img src="img/gabolle-v106-explore.jpg" alt="로컬 장소 지도 탐색" loading="lazy">
-        <img src="img/gabolle-v106-place.jpg" alt="장소 상세 화면" loading="lazy">
-        <img src="img/gabolle-app-04-ai-itinerary.jpg" alt="AI 일정 화면" loading="lazy">
-        <img src="img/gabolle-v106-route-en.jpg" alt="영어 코스 화면" loading="lazy">
-        <figcaption>1.0.6 앱 화면 · 홈 · 지도 탐색 · 장소 상세 · AI 일정 · 영어 코스 화면 <span>(앱 화면은 팀 결과물입니다)</span></figcaption>
-      </figure>
       <section class="deep-case" id="gb-rag" aria-label="가볼래 대표 사례 2">
         <p class="deep-case-label">대표 사례 2 · 프로젝트 종료 후 혼자 추가한 챗봇 RAG (Python · 다국어 임베딩 · Gemini API)</p>
         <h4>챗봇이 장소를 지어내지 않고 장소 DB에서 찾아 답하게 했다</h4>
@@ -306,6 +301,15 @@
         <img src="img/gb-place.jpg" alt="코스 속 장소 상세" loading="lazy">
         <figcaption>1.0.7 스토어 버전 · ① 시작 화면 · ② AI가 짠 코스와 도보 경로 · ③ 코스 속 장소 상세</figcaption>
       </figure>
+      <details class="project-detail more screens"><summary>앱·웹 화면 더 보기 (11장)<span class="summary-hint">펼쳐 보기</span></summary><div class="detail-body">
+      <figure class="phone-row" aria-label="가볼래 1.0.6 앱 화면">
+        <img src="img/gabolle-v106-home.jpg" alt="가볼래 홈 화면" loading="lazy">
+        <img src="img/gabolle-v106-explore.jpg" alt="로컬 장소 지도 탐색" loading="lazy">
+        <img src="img/gabolle-v106-place.jpg" alt="장소 상세 화면" loading="lazy">
+        <img src="img/gabolle-app-04-ai-itinerary.jpg" alt="AI 일정 화면" loading="lazy">
+        <img src="img/gabolle-v106-route-en.jpg" alt="영어 코스 화면" loading="lazy">
+        <figcaption>1.0.6 앱 화면 · 홈 · 지도 탐색 · 장소 상세 · AI 일정 · 영어 코스 화면 <span>(앱 화면은 팀 결과물입니다)</span></figcaption>
+      </figure>
       <figure class="phone-row" aria-label="가볼래 여행 도구 화면">
         <img src="img/gabolle-3-itinerary.jpg" alt="날짜별 여행 일정과 이동 시간" loading="lazy">
         <img src="img/gabolle-app-05-menu-translate.jpg" alt="메뉴판 사진 번역 화면" loading="lazy">
@@ -318,6 +322,7 @@
         <img src="img/gabolle-pc-explore-card.jpg" alt="웹에서 부산 전체 축제를 지도로 찾고 장소 카드를 띄운 화면" loading="lazy">
         <figcaption>웹 화면 · 분류별 장소를 부산 전체 지도에서 찾고, 핀을 누르면 장소 카드가 뜹니다 <span>(사진 출처는 카드에 표기)</span></figcaption>
       </figure>
+      </div></details>
       <details class="project-detail more"><summary>담당 · 사용 도구 · 수행 내용 자세히 보기<span class="summary-hint">펼쳐 보기</span></summary><div class="detail-body"><p class="service-intro"><strong>부산을 찾은 외국인 여행자가 날짜·취향·이동 조건(경사·그늘)을 넣으면 AI 도보 일정과 경로를 지도에 보여 주는 앱입니다.</strong> 6개 언어를 지원하고, Google Play·App Store에 출시했습니다(1.0.1 출시 후 1.0.7까지 업데이트).</p><dl class="project-facts">
             <div><dt>담당</dt><dd>PM · 인프라 · 앱 · 출시 · AI RAG</dd></div>
             <div><dt>기여</dt><dd>앱 코드(frontend/src) git blame 본인 비중 46%(11/4 기준, 팀 1위) · AI 코딩 에이전트로 작성, 설계·검토는 직접 · 일정 추천·메뉴 OCR·경사 계산은 팀원 담당</dd></div>
@@ -509,9 +514,13 @@ RETURN n = 1;</code></pre>
         <figure><img src="img/by-thermal.jpg" alt="과열 감지 알림과 열화상 오버레이" loading="lazy"><figcaption><strong>과열 감지</strong>알림과 열화상 오버레이</figcaption></figure>
         <figure><img src="img/by-alert.jpg" alt="화재·과열 감지 시 경보 배너와 확인 요청" loading="lazy"><figcaption><strong>화재 경보</strong>경보 배너와 확인 요청</figcaption></figure>
         <figure><img src="img/by-eventlog.jpg" alt="이벤트 로그와 필터·미해결 집계" loading="lazy"><figcaption><strong>이벤트 로그</strong>필터·미해결 집계</figcaption></figure>
+      </figure>
+      <details class="project-detail more screens"><summary>지도 화면 더 보기 (2장)<span class="summary-hint">펼쳐 보기</span></summary><div class="detail-body">
+      <figure class="media-grid bbiyong-shots" aria-label="삐용 지도 화면">
         <figure class="wide"><img src="img/by-map3d.jpg" alt="순찰 구역 3D 지도와 로봇 상태 패널" loading="lazy"><figcaption><strong>순찰 구역</strong>3D 지도 · 로봇 상태 패널</figcaption></figure>
         <figure class="wide"><img src="img/by-marker.jpg" alt="지도 위 경보 마커" loading="lazy"><figcaption><strong>경보 마커</strong>지도 위 경보 마커 · 클릭하면 해당 위치 영상</figcaption></figure>
       </figure>
+      </div></details>
       <section class="deep-case" aria-label="삐용 대표 사례 1">
         <p class="deep-case-label">대표 사례 1 · 실시간 연결 · 원격 조작 · 지도 좌표 (React · TypeScript · STOMP · JWT)</p>
         <h4>실시간 연결·원격 조작·지도 좌표가 끊기거나 어긋나지 않는 관제 화면을 만들다</h4>
