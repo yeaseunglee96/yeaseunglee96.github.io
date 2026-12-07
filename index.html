@@ -119,6 +119,7 @@
 .process-flow.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .process-flow.four{grid-template-columns:repeat(4,minmax(0,1fr))}
 .phone-row.three{grid-template-columns:repeat(3,minmax(0,1fr));max-width:640px}
+.phone-row.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:430px}
 .shot-row{margin:18px 0 14px;display:grid;gap:12px;grid-template-columns:minmax(0,.32fr) minmax(0,1fr);align-items:start}
 .shot-row img{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);background:#fff}
 .shot-row figcaption{grid-column:1/-1;font-size:12.5px;color:var(--muted)}
@@ -406,16 +407,21 @@
         </table>
         <p class="table-note">개발용 영상 16편 결과입니다. 이후 팀의 최종 파이프라인은 파인튜닝 VLM으로 바뀌었습니다.</p>
       </section>
-      <figure class="phone-row seven" aria-label="쿠킹테이블 앱 화면">
+      <figure class="phone-row" aria-label="쿠킹테이블 앱 화면">
         <img src="img/ct-home.jpg" alt="홈 화면: 요리 점수와 요리 찍기 버튼" loading="lazy">
         <img src="img/ct-steps.jpg" alt="AI가 나눈 7단계 보기" loading="lazy">
         <img src="img/ct-log.jpg" alt="기록장: 점수·레벨·주간 랭킹" loading="lazy">
-        <img src="img/ct-explore.jpg" alt="둘러보기: 다른 사람의 요리 영상" loading="lazy">
         <img src="img/ct-share.jpg" alt="자동 게시 연결" loading="lazy">
-        <img src="img/ct-consent.jpg" alt="영상별 학습 동의" loading="lazy">
         <img src="img/ct-send.jpg" alt="로보터블에 보내기 전 재확인" loading="lazy">
-        <figcaption>실제 휴대폰 화면 · 홈 · 단계 확인 · 기록장 · 둘러보기 · 자동 게시 · 영상별 동의 · 전달 전 재확인 <span>(앱 화면은 팀 결과물입니다)</span></figcaption>
+        <figcaption>실제 휴대폰 화면 · 홈 · AI가 나눈 단계 · 기록장 · 자동 게시 · 전달 전 재확인 <span>(앱 화면은 팀 결과물입니다)</span></figcaption>
       </figure>
+      <details class="project-detail more screens"><summary>앱 화면 더 보기 (2장)<span class="summary-hint">펼쳐 보기</span></summary><div class="detail-body">
+      <figure class="phone-row two" aria-label="쿠킹테이블 앱 화면 더 보기">
+        <img src="img/ct-explore.jpg" alt="둘러보기: 다른 사람의 요리 영상" loading="lazy">
+        <img src="img/ct-consent.jpg" alt="영상별 학습 동의" loading="lazy">
+        <figcaption>둘러보기 · 영상별 학습 동의 <span>(앱 화면은 팀 결과물입니다)</span></figcaption>
+      </figure>
+      </div></details>
       <section class="deep-case" id="ct-payout" aria-label="쿠킹테이블 대표 사례 2">
         <p class="deep-case-label">대표 사례 2 · 같은 출금이 두 번 지급되지 않게 (PostgreSQL · Flyway)</p>
         <h4>"지금 보내기"와 스케줄러가 겹쳐도 출금은 한 번만 나가게 했다</h4>
